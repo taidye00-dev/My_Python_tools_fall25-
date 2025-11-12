@@ -1,0 +1,27 @@
+[project]
+name = "maya"
+version = "0.1.0"
+description = "set of tools to help with maya"
+authors = [
+    {name = "Tia, Laws"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pyside6 (>=6.10.0,<7.0.0)"
+]
+
+[tool.poetry]
+packages = [
+    {include= "maya", from= "vendor/mayaSDK"},
+    {include= "pymel", from= "vendor/mayaSDK"},
+    {include= "maya_rigging_tools", from= "src"},
+    {include="unreal", from="vendor"}
+
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
